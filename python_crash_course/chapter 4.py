@@ -72,3 +72,12 @@
    #seen[value] = index
 
 #CONTAINS DUPLICATE
+class Solution(object):
+    def containsDuplicate(self, nums):
+         seen = {}
+         for index, value in enumerate(nums):
+              if value in seen:
+                 return True
+              seen[value] = True
+         return False
+                 
