@@ -1,0 +1,107 @@
+\documentclass[9pt,letterpaper]{article}
+
+\usepackage[top=0.38in,bottom=0.38in,left=0.50in,right=0.50in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{xcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=0.18in, topsep=0.4pt, itemsep=0.4pt, parsep=0pt, partopsep=0pt}
+
+\titleformat{\section}
+  {\normalsize\bfseries\uppercase}
+  {}{0pt}{}
+  [\vspace{-3pt}\rule{\textwidth}{0.5pt}]
+\titlespacing*{\section}{0pt}{4pt}{2pt}
+
+\newcommand{\resumeProject}[3]{%
+  \textbf{#1} \hfill #3\\
+  \textit{#2}\vspace{0pt}
+}
+
+\newcommand{\resumeRole}[4]{%
+  \textbf{#1} \hfill #4\\
+  \textit{#2} \hfill \textit{#3}\vspace{0pt}
+}
+
+\begin{document}
+
+\begin{center}
+    {\Large\bfseries CASEY KIIZA}\\[1pt]
+    Ontario, Canada \;|\; \href{mailto:caseykizza@gmail.com}{caseykizza@gmail.com} \;|\;
+    \href{https://github.com/CaseyKiiza2026}{github.com/CaseyKiiza2026} \;|\;
+    \href{https://www.linkedin.com/}{LinkedIn}
+\end{center}
+
+\section{Technical Skills}
+\textbf{Languages:} Python, SQL, TypeScript, JavaScript, HTML, CSS\\
+\textbf{Machine Learning \& Data:} Scikit-learn, Pandas, NumPy, Matplotlib, exploratory data analysis, feature engineering, regression, model evaluation\\
+\textbf{AI \& Backend:} LLM APIs, prompt engineering, structured outputs, agent workflows, FastAPI, REST APIs, JSON\\
+\textbf{Databases:} MySQL, normalization, SQL queries\\
+\textbf{Tools:} Git, GitHub, Jupyter Notebook, VS Code, 
+
+\section{Projects}
+\resumeProject
+  {Vehicle Valuation and Depreciation Intelligence Platform}
+  {Python, Pandas, NumPy, Matplotlib, Scikit-learn, XGBoost, \;|\; \href{https://github.com/CaseyKiiza2026}{GitHub}}
+  {July 2026 -- Present}
+\begin{itemize}
+   \item Built an end-to-end machine learning pipeline to estimate used-vehicle market values and analyze depreciation trends using over 2.6 million real-world vehicle listings.
+   \item Performed exploratory data analysis (EDA) and designed robust preprocessing pipelines to address missing values, outliers, duplicate records, categorical encoding, and feature redundancy.
+   \item Developed and compared multiple regression models, including Linear Regression, Ridge Regression, Random Forest, and XGBoost, to identify the strongest predictive approach.
+   \item Evaluated model performance using MAE, RMSE, and $R^2$, conducting residual analysis and feature importance evaluation to improve model reliability.
+   \item Improved predictive performance through feature engineering, cross-validation, and hyperparameter tuning.
+\end{itemize}
+
+\resumeProject
+  {Business Process Analytics Platform}
+  {Python, FastAPI, LLM APIs, LangGraph, Agent Workflows \;|\; \href{https://github.com/CaseyKiiza2026}{GitHub}}
+  {April 2026 -- June 2026}
+\begin{itemize}
+  \item Built an AI-powered business process analytics platform that transforms natural-language workflow descriptions into structured process maps.
+  \item Developed modular agent workflows to validate process descriptions, extract workflow steps, and identify operational bottlenecks.
+  \item Designed a scoring framework to rank automation opportunities based on business impact, implementation complexity, and expected return on investment.
+  \item Generated executive reports summarizing workflow inefficiencies, automation recommendations, and implementation priorities.
+  \item Persisted audit results in a relational database and developed a dashboard for reviewing historical analyses.
+  \item Deployed the application with a REST API supporting end-to-end workflow analysis.
+\end{itemize}
+
+\resumeProject
+  {AI-Assisted Digital Audio Workstation -- Hackathon Project}
+  {React, TypeScript, Javascript, Web Audio API, Python, FastAPI}
+  {Nov 2025}
+\begin{itemize}
+  \item Led the design and implementation of a browser-based digital audio workstation integrating AI-generated parameters while preserving user control.
+  \item Implemented and tested real-time audio scheduling and transport logic in TypeScript using the Web Audio API.
+  \item Prototyped REST-based AI parameter endpoints with Python and FastAPI and documented system behavior for testing and iteration.
+\end{itemize}
+
+\section{Leadership}
+\resumeRole{Team Lead -- Trent University Hackathon}{Trent University}{Ontario, Canada}{2026}
+\begin{itemize}
+  \item Coordinated feature planning, technical implementation, and team responsibilities under strict time constraints.
+  \item Presented the final solution to judges and led the team to a second-place finish.
+\end{itemize}
+
+\section{Education}
+\resumeRole{Bachelor of Science in Computer Science}{Trent University}{Ontario, Canada}{ December 2026}
+\textbf{Specialization:} Theoretical Computer Science\\
+\textbf{Relevant Coursework:} Data Mining, Database Design and Implementation, Server-Side Web Development, Computer and Information Security, Project Management
+\textbf{Relevant Certificates:} Machine Learning Specialization — DeepLearning.AI / Stanford Online, Andrew Ng
+
+\section{Work Experience}
+\resumeRole{Crew Member}{McDonald's}{Ontario, Canada}{March 2025 -- Present}
+\begin{itemize}
+  \item Collaborate within a high-volume team environment while maintaining operational accuracy and service standards.
+  \item Prioritize competing tasks, respond to customer needs, and adapt quickly during peak operating periods.
+\end{itemize}
+
+\end{document}
